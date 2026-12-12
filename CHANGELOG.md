@@ -1,6 +1,6 @@
 # Changelog
 
-## microsoft-security, unreleased
+## microsoft-security 0.8.0 (2026-12-12)
 
 **Added**
 - microsoft-security: the capabilities manifest knows the seven data sources the framework's triage
