@@ -3,6 +3,11 @@
 ## microsoft-security, unreleased
 
 **Added**
+- microsoft-security: the capabilities manifest knows the seven data sources the framework's triage
+  playbooks added (`AI gateway logs`, `CI/CD audit logs`, `Cloud data-plane access logs`,
+  `HR leaver records`, `Network device logs`, `Network flow or workload runtime telemetry`,
+  `Software composition analysis`). The integration provides none of them, so a binding reports
+  each as unavailable.
 - microsoft-security: `activity_records(..., object_ids=[...])` searches the audit log for the
   records on the objects named (`objectIdFilters`), alone or with the people named. A SharePoint
   or OneDrive file is named by its URL as the records write it, unencoded (the service matched

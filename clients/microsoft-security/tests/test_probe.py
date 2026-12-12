@@ -190,7 +190,7 @@ async def test_the_binding_is_a_valid_binding_file_that_answers_every_data_sourc
     binding = await defender_for_business().get_capabilities()
 
     jsonschema.validate(binding, SCHEMA)
-    assert set(binding["data_sources"]) == set(DATA_SOURCES) and len(DATA_SOURCES) == 85
+    assert set(binding["data_sources"]) == set(DATA_SOURCES) and len(DATA_SOURCES) == 92
     assert all(isinstance(v, bool) for v in binding["data_sources"].values())
     assert "alert_type_map" not in binding, "a field nothing reads any more"
     assert "Defender XDR" in binding["deployment"]

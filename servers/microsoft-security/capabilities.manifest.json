@@ -368,6 +368,9 @@
     "AD/GPO & deployment-infrastructure logs": {
       "any_of": []
     },
+    "AI gateway logs": {
+      "any_of": []
+    },
     "API gateway logs": {
       "any_of": []
     },
@@ -415,6 +418,9 @@
     "CDN / WAF logs": {
       "any_of": []
     },
+    "CI/CD audit logs": {
+      "any_of": []
+    },
     "Change / maintenance schedule": {
       "any_of": []
     },
@@ -431,6 +437,9 @@
       "any_of": []
     },
     "Cloud control-plane audit logs": {
+      "any_of": []
+    },
+    "Cloud data-plane access logs": {
       "any_of": []
     },
     "Cloud-storage audit logs": {
@@ -553,6 +562,9 @@
     "HR context (joiner-mover-leaver)": {
       "any_of": []
     },
+    "HR leaver records": {
+      "any_of": []
+    },
     "Host-application logs for AI features": {
       "any_of": []
     },
@@ -618,7 +630,13 @@
     "Network / CASB / firewall logs": {
       "any_of": []
     },
+    "Network device logs": {
+      "any_of": []
+    },
     "Network flow / NDR": {
+      "any_of": []
+    },
+    "Network flow or workload runtime telemetry": {
       "any_of": []
     },
     "Network-device AAA / admin logs": {
@@ -647,6 +665,9 @@
         "hunting:DeviceProcessEvents"
       ],
       "fallback": "alert_evidence"
+    },
+    "Software composition analysis": {
+      "any_of": []
     },
     "Software inventory / SBOM": {
       "any_of": [
